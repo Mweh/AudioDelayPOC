@@ -1,0 +1,27 @@
+name: AudioDelayPOC
+options:
+  bundleIdPrefix: com.example
+packages:
+  SnapKit:
+    url: https://github.com/SnapKit/SnapKit.git
+    from: 5.7.1
+targets:
+  AudioDelayPOC:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: AudioDelayPOC
+    info:
+      path: AudioDelayPOC/Info.plist
+      properties:
+        UILaunchStoryboardName: LaunchScreen
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Default Configuration
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+        NSMicrophoneUsageDescription: "This app requires microphone access to demonstrate real-time audio delay and routing."
+    dependencies:
+      - package: SnapKit

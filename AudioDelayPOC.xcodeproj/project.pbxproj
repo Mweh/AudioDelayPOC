@@ -6,133 +6,248 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1914C9E715A88F60B4165CCD /* AudioEngineManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A044E49080C166359C8B887 /* AudioEngineManager.swift */; };
+		2CB9DFDDBBCB1EAA7F999C2E /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 8E224B2670349BFF20BDEAE1 /* SnapKit */; };
+		36367D209538957FA1BB9487 /* DelaySliderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D31CB97C54071CDBF3B25AB /* DelaySliderView.swift */; };
+		52D5484EF8C37692C7CCEB62 /* DeviceInfoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834B666D6720CE56912798C2 /* DeviceInfoView.swift */; };
+		69D5430197174FBC61E26C07 /* RouteLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2F4D91B78AFBCE4FACD0856 /* RouteLogger.swift */; };
+		7197F0415716FA2A7D164139 /* DelayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB368BB2D061633888E15161 /* DelayViewModel.swift */; };
+		93FEFCECAA2476459BC8FF49 /* DelayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE34E80ADFF72659115B0FF4 /* DelayViewController.swift */; };
+		A4CE5BDEBC97762E78986721 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFB71918AE7732D4DA99CC9 /* AppDelegate.swift */; };
+		BBE15883D5C34D031F39A573 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F86011D686265B0379548576 /* SceneDelegate.swift */; };
+		D0C591C94AAEACE1A95A6431 /* PermissionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1535157D11353EA4264FA430 /* PermissionManager.swift */; };
+		D6571E1F7435C56290E85719 /* AudioMeterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F4C031279B0B5347F038776 /* AudioMeterView.swift */; };
+		DD124D3743250E0EE8ACA307 /* RouteStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4C79872A5788F425192111E /* RouteStatusView.swift */; };
+		F0525FDF97588F6D2625A090 /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E911749942C67911ACEFE64 /* AudioSessionManager.swift */; };
+		F3937E8D5C5814875FEAF3F1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8AD852C45BFDD1499622A304 /* Assets.xcassets */; };
+		F4F8FB923CBB6A194A600522 /* LogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C56D9F2FDF34DA33E1EC71E8 /* LogView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		9FEFC7A33034025E00688CB7 /* AudioDelayPOC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudioDelayPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1535157D11353EA4264FA430 /* PermissionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionManager.swift; sourceTree = "<group>"; };
+		1D31CB97C54071CDBF3B25AB /* DelaySliderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelaySliderView.swift; sourceTree = "<group>"; };
+		2994CA5227C0DDE84BFBBE1A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4F4C031279B0B5347F038776 /* AudioMeterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioMeterView.swift; sourceTree = "<group>"; };
+		7A044E49080C166359C8B887 /* AudioEngineManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioEngineManager.swift; sourceTree = "<group>"; };
+		834B666D6720CE56912798C2 /* DeviceInfoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceInfoView.swift; sourceTree = "<group>"; };
+		8AD852C45BFDD1499622A304 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9AFB71918AE7732D4DA99CC9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9E911749942C67911ACEFE64 /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		B5C123E6F963D85F1F687C39 /* AudioDelayPOC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AudioDelayPOC.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE34E80ADFF72659115B0FF4 /* DelayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayViewController.swift; sourceTree = "<group>"; };
+		C2F4D91B78AFBCE4FACD0856 /* RouteLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteLogger.swift; sourceTree = "<group>"; };
+		C56D9F2FDF34DA33E1EC71E8 /* LogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogView.swift; sourceTree = "<group>"; };
+		CB368BB2D061633888E15161 /* DelayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DelayViewModel.swift; sourceTree = "<group>"; };
+		E4C79872A5788F425192111E /* RouteStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteStatusView.swift; sourceTree = "<group>"; };
+		F86011D686265B0379548576 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		9FEFC7A53034025E00688CB7 /* AudioDelayPOC */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AudioDelayPOC;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
-
 /* Begin PBXFrameworksBuildPhase section */
-		9FEFC7A03034025E00688CB7 /* Frameworks */ = {
+		6DF510EFD5A2500C02322C3B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2CB9DFDDBBCB1EAA7F999C2E /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		9FEFC79A3034025E00688CB7 = {
+		0C5EB0CA2EDFDC6692A131EA /* AudioDelayPOC */ = {
 			isa = PBXGroup;
 			children = (
-				9FEFC7A53034025E00688CB7 /* AudioDelayPOC */,
-				9FEFC7A43034025E00688CB7 /* Products */,
+				8AD852C45BFDD1499622A304 /* Assets.xcassets */,
+				2994CA5227C0DDE84BFBBE1A /* Info.plist */,
+				A69639197183E1461ED9C438 /* App */,
+				982BD1E1D17F24096D7A44E7 /* Components */,
+				215854107BD3E9AB90C8E1E5 /* Core */,
+				D2018D054DD77DD4DC4DA951 /* Features */,
+			);
+			path = AudioDelayPOC;
+			sourceTree = "<group>";
+		};
+		215854107BD3E9AB90C8E1E5 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7A044E49080C166359C8B887 /* AudioEngineManager.swift */,
+				9E911749942C67911ACEFE64 /* AudioSessionManager.swift */,
+				1535157D11353EA4264FA430 /* PermissionManager.swift */,
+				C2F4D91B78AFBCE4FACD0856 /* RouteLogger.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3855E4B56D62F1E1D79BB45D /* Delay */ = {
+			isa = PBXGroup;
+			children = (
+				BE34E80ADFF72659115B0FF4 /* DelayViewController.swift */,
+				CB368BB2D061633888E15161 /* DelayViewModel.swift */,
+			);
+			path = Delay;
+			sourceTree = "<group>";
+		};
+		7EA67C5960A7DF6C6AE5B553 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B5C123E6F963D85F1F687C39 /* AudioDelayPOC.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		982BD1E1D17F24096D7A44E7 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4F4C031279B0B5347F038776 /* AudioMeterView.swift */,
+				1D31CB97C54071CDBF3B25AB /* DelaySliderView.swift */,
+				834B666D6720CE56912798C2 /* DeviceInfoView.swift */,
+				C56D9F2FDF34DA33E1EC71E8 /* LogView.swift */,
+				E4C79872A5788F425192111E /* RouteStatusView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A69639197183E1461ED9C438 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9AFB71918AE7732D4DA99CC9 /* AppDelegate.swift */,
+				F86011D686265B0379548576 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CAEF63544B516C43089E3AE7 = {
+			isa = PBXGroup;
+			children = (
+				0C5EB0CA2EDFDC6692A131EA /* AudioDelayPOC */,
+				7EA67C5960A7DF6C6AE5B553 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		9FEFC7A43034025E00688CB7 /* Products */ = {
+		D2018D054DD77DD4DC4DA951 /* Features */ = {
 			isa = PBXGroup;
 			children = (
-				9FEFC7A33034025E00688CB7 /* AudioDelayPOC.app */,
+				3855E4B56D62F1E1D79BB45D /* Delay */,
 			);
-			name = Products;
+			path = Features;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9FEFC7A23034025E00688CB7 /* AudioDelayPOC */ = {
+		DF11922E3815090C98486095 /* AudioDelayPOC */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9FEFC7AE3034025F00688CB7 /* Build configuration list for PBXNativeTarget "AudioDelayPOC" */;
+			buildConfigurationList = F25325251152E1D99EF82FC4 /* Build configuration list for PBXNativeTarget "AudioDelayPOC" */;
 			buildPhases = (
-				9FEFC79F3034025E00688CB7 /* Sources */,
-				9FEFC7A03034025E00688CB7 /* Frameworks */,
-				9FEFC7A13034025E00688CB7 /* Resources */,
+				DCF31E9B25903D1A7F0945E4 /* Sources */,
+				8FCF2834E494011E9F40A31D /* Resources */,
+				6DF510EFD5A2500C02322C3B /* Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				9FEFC7A53034025E00688CB7 /* AudioDelayPOC */,
-			);
 			name = AudioDelayPOC;
 			packageProductDependencies = (
+				8E224B2670349BFF20BDEAE1 /* SnapKit */,
 			);
 			productName = AudioDelayPOC;
-			productReference = 9FEFC7A33034025E00688CB7 /* AudioDelayPOC.app */;
+			productReference = B5C123E6F963D85F1F687C39 /* AudioDelayPOC.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		9FEFC79B3034025E00688CB7 /* Project object */ = {
+		59FC6DAFBA6FD585C12AE04B /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 2630;
-				TargetAttributes = {
-					9FEFC7A23034025E00688CB7 = {
-						CreatedOnToolsVersion = 26.3;
-					};
-				};
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
 			};
-			buildConfigurationList = 9FEFC79E3034025E00688CB7 /* Build configuration list for PBXProject "AudioDelayPOC" */;
+			buildConfigurationList = 33478CBDE3ED9A7B4DDE26FC /* Build configuration list for PBXProject "AudioDelayPOC" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				en,
 				Base,
+				en,
 			);
-			mainGroup = 9FEFC79A3034025E00688CB7;
+			mainGroup = CAEF63544B516C43089E3AE7;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				792BAA8859C7529380DEB765 /* XCRemoteSwiftPackageReference "SnapKit" */,
+			);
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 9FEFC7A43034025E00688CB7 /* Products */;
+			productRefGroup = 7EA67C5960A7DF6C6AE5B553 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9FEFC7A23034025E00688CB7 /* AudioDelayPOC */,
+				DF11922E3815090C98486095 /* AudioDelayPOC */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		9FEFC7A13034025E00688CB7 /* Resources */ = {
+		8FCF2834E494011E9F40A31D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F3937E8D5C5814875FEAF3F1 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		9FEFC79F3034025E00688CB7 /* Sources */ = {
+		DCF31E9B25903D1A7F0945E4 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A4CE5BDEBC97762E78986721 /* AppDelegate.swift in Sources */,
+				1914C9E715A88F60B4165CCD /* AudioEngineManager.swift in Sources */,
+				D6571E1F7435C56290E85719 /* AudioMeterView.swift in Sources */,
+				F0525FDF97588F6D2625A090 /* AudioSessionManager.swift in Sources */,
+				36367D209538957FA1BB9487 /* DelaySliderView.swift in Sources */,
+				93FEFCECAA2476459BC8FF49 /* DelayViewController.swift in Sources */,
+				7197F0415716FA2A7D164139 /* DelayViewModel.swift in Sources */,
+				52D5484EF8C37692C7CCEB62 /* DeviceInfoView.swift in Sources */,
+				F4F8FB923CBB6A194A600522 /* LogView.swift in Sources */,
+				D0C591C94AAEACE1A95A6431 /* PermissionManager.swift in Sources */,
+				69D5430197174FBC61E26C07 /* RouteLogger.swift in Sources */,
+				DD124D3743250E0EE8ACA307 /* RouteStatusView.swift in Sources */,
+				BBE15883D5C34D031F39A573 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		9FEFC7AC3034025F00688CB7 /* Debug */ = {
+		6C503677FCF2528765EC2CDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = QH8QAGW526;
+				INFOPLIST_FILE = AudioDelayPOC/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AudioDelayPOC;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9601D9573C28A216B1D8406B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -162,14 +277,13 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_OPTIMIZATION_LEVEL = 0;
 				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
 					"$(inherited)",
+					"DEBUG=1",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -177,25 +291,25 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
-		9FEFC7AD3034025F00688CB7 /* Release */ = {
+		EC5528F0A2BE794794CBE19D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
 				CLANG_ENABLE_OBJC_WEAK = YES;
@@ -225,8 +339,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -234,100 +347,75 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
-		9FEFC7AF3034025F00688CB7 /* Debug */ = {
+		FD7A2C33CFA5A6B3025D1A55 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = QH8QAGW526;
+				INFOPLIST_FILE = AudioDelayPOC/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.fahmi.AudioDelayPOC;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AudioDelayPOC;
+				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		9FEFC7B03034025F00688CB7 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.fahmi.AudioDelayPOC;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		9FEFC79E3034025E00688CB7 /* Build configuration list for PBXProject "AudioDelayPOC" */ = {
+		33478CBDE3ED9A7B4DDE26FC /* Build configuration list for PBXProject "AudioDelayPOC" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9FEFC7AC3034025F00688CB7 /* Debug */,
-				9FEFC7AD3034025F00688CB7 /* Release */,
+				9601D9573C28A216B1D8406B /* Debug */,
+				EC5528F0A2BE794794CBE19D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
-		9FEFC7AE3034025F00688CB7 /* Build configuration list for PBXNativeTarget "AudioDelayPOC" */ = {
+		F25325251152E1D99EF82FC4 /* Build configuration list for PBXNativeTarget "AudioDelayPOC" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				9FEFC7AF3034025F00688CB7 /* Debug */,
-				9FEFC7B03034025F00688CB7 /* Release */,
+				FD7A2C33CFA5A6B3025D1A55 /* Debug */,
+				6C503677FCF2528765EC2CDF /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
+			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		792BAA8859C7529380DEB765 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.7.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8E224B2670349BFF20BDEAE1 /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 792BAA8859C7529380DEB765 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 9FEFC79B3034025E00688CB7 /* Project object */;
+	rootObject = 59FC6DAFBA6FD585C12AE04B /* Project object */;
 }
